@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
     s.name = 'HeapNotificationAutocapture'
-    s.version = '0.8.3'
+    s.version = '0.8.4'
     s.summary = 'HeapNotificationAutocapture is an push notification autocapture library for iOS, watchOS, and macOS apps.'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
 
-    s.source = { :http => "https://github.com/heap/heap-notification-autocapture-sdk/releases/download/#{s.version}/package.zip", :type => 'zip' }
+    s.source = { :http => "https://github.com/heap/heap-notification-autocapture-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '87a750e486b978a0fcae3158d9a69907228ea4152e56f4920ecb9242eda818fc' }
 
     s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
                     The Content Square iOS SDK License 1.0

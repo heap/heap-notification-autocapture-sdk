@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HeapNotificationAutocapture",
-            url: "https://github.com/heap/heap-notification-autocapture-sdk/releases/download/0.8.3/package.zip",
-            checksum: "7450f57de3a9b9e8d6cd41df19ae801ec09b79986949fef3ec268e237c8cd55a"
+            url: "https://github.com/heap/heap-notification-autocapture-sdk/releases/download/0.8.4/package.zip",
+            checksum: "87a750e486b978a0fcae3158d9a69907228ea4152e56f4920ecb9242eda818fc"
     )
     ],
     swiftLanguageVersions: [.v5]
